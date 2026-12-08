@@ -20,13 +20,13 @@ In 1945, scientists who had worked on the Manhattan Project founded the *Bulleti
 
 Digging into the AI side, I found Sarah Kreps' piece, *AI Doom Has a Precision Problem*. It reminded me of a distinction I use every day at work but had never applied to this: **risk versus uncertainty.**
 
-**Risk** you can measure. You have history, you understand the drivers, and you can put a range around the outcome. In my world, we shock interest rates, stress deposit behavior, and backtest our assumptions. We don't always like the answer, but we know what we're looking at.
+**Risk** you can measure. You have history, you understand the drivers, and you can put a range around the outcome. In my world, we shock interest rates, stress deposit behavior, and backtest our assumptions. We don't always like the answer, but we know what we're looking at. And honestly, even in banking, some of what we call risk edges into uncertainty.
 
 **Uncertainty** is when you don't have that footing. There's no track record, the paths to harm aren't clear, and you may not even be modeling the right thing. Kreps breaks uncertainty into three layers:
 
-- **Parameters:** What are the key inputs, and how big are they?
-- **Trajectory:** Does today's pace hold, and for how long?
-- **Threats:** Are we even looking at the right ones?
+- **Parameter uncertainty:** What are the key inputs, and how big are they?
+- **Trajectory (scenario) uncertainty:** Does today's pace hold, and for how long?
+- **Threat-mechanism (structural or model) uncertainty:** Are we even looking at the right threats?
 
 You can put a precise-looking probability on top of that, but it doesn't make the problem measurable. It only makes it *look* measurable.
 
