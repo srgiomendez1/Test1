@@ -1,6 +1,6 @@
 {
 "fuente": "Banxico SIE, serie SF43936 (Cetes 28 dias, tasa de rendimiento, subasta semanal)",
-"actualizado": "2026-12-15",
+"actualizado": "2026-12-23",
 "datos": [
 [
 "2024-12-05",
@@ -429,6 +429,10 @@
 [
 "2026-12-17",
 6.21
+],
+[
+"2026-12-24",
+6.35
 ]
 ]
 }
